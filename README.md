@@ -1,24 +1,13 @@
+# Hai, aku Wulan 👋
 
-# Hai, aku wulanliaviona 👋
+Mahasiswa **Sistem Informasi** di Universitas Muhammadiyah Bengkulu.
+Suka gambar anime, olahraga, dan terus belajar. *Work in progress*, seperti gambarku yang belum selesai.
 
-Front End Developer yang suka bikin web responsif dan enak dilihat.
-React · JavaScript · Node.js · Tailwind CSS
+![Sistem Informasi](https://img.shields.io/badge/Sistem%20Informasi-2f7bff?style=for-the-badge&labelColor=0a1c4a)
+![Anime Art](https://img.shields.io/badge/Anime%20Art-9fd0ff?style=for-the-badge&labelColor=0a1c4a)
+![Olahraga](https://img.shields.io/badge/Olahraga-8fa3bf?style=for-the-badge&labelColor=0a1c4a)
+![Work in Progress](https://img.shields.io/badge/Work%20in%20Progress-e4ecf7?style=for-the-badge&labelColor=0a1c4a)
 
 🌐 **Portofolio:** https://wulanliaviona-blip.github.io
 
 ![snake](https://raw.githubusercontent.com/wulanliaviona-blip/wulanliaviona-blip/output/snake.svg)
-
-<!--
-**wulanliaviona-blip/wulanliaviona-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
