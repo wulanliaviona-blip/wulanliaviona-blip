@@ -1,4 +1,12 @@
-## Hi there 👋
+
+# Hai, aku wulanliaviona 👋
+
+Front End Developer yang suka bikin web responsif dan enak dilihat.
+React · JavaScript · Node.js · Tailwind CSS
+
+🌐 **Portofolio:** https://LINK-PORTOFOLIO-KAMU.vercel.app
+
+![snake](https://raw.githubusercontent.com/wulanliaviona-blip/wulanliaviona-blip/output/snake.svg)
 
 <!--
 **wulanliaviona-blip/wulanliaviona-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
