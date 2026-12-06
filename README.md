@@ -1,13 +1,29 @@
-# Hai, aku Wulan 👋
+<div align="center">
 
-Mahasiswa **Sistem Informasi** di Universitas Muhammadiyah Bengkulu.
-Suka gambar anime, olahraga, dan terus belajar. *Work in progress*, seperti gambarku yang belum selesai.
+<img src="banner.jpeg" alt="banner" width="100%" />
 
-![Sistem Informasi](https://img.shields.io/badge/Sistem%20Informasi-2f7bff?style=for-the-badge&labelColor=0a1c4a)
-![Anime Art](https://img.shields.io/badge/Anime%20Art-9fd0ff?style=for-the-badge&labelColor=0a1c4a)
-![Olahraga](https://img.shields.io/badge/Olahraga-8fa3bf?style=for-the-badge&labelColor=0a1c4a)
-![Work in Progress](https://img.shields.io/badge/Work%20in%20Progress-e4ecf7?style=for-the-badge&labelColor=0a1c4a)
+# Hai, aku Wulan Liaviona 👋
 
-🌐 **Portofolio:** https://wulanliaviona-blip.github.io
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=450&lines=Web+Developer+Pemula;Suka+Belajar+HTML+%26+CSS;Lagi+Semangat+Ngoding+🚀" alt="typing" />
 
-![snake](https://raw.githubusercontent.com/wulanliaviona-blip/wulanliaviona-blip/output/snake.svg)
+</div>
+
+## 🙋‍♀️ Tentang Aku
+- 🎓 Sedang belajar web development
+- 🌱 Fokus: HTML, CSS, JavaScript
+- 📫 Kontak: tulis email/IG kamu di sini
+
+## 🛠️ Skill
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
+
+## 📊 Statistik GitHub
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wulanliaviona-blip&show_icons=true&theme=tokyonight" />
+</p>
+
+## 🐍 Kontribusi
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wulanliaviona-blip/wulanliaviona-blip/output/github-snake.svg" alt="snake" />
+</p>
