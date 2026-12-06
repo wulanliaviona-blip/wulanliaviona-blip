@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="keren.gif" alt="video" width="100%" />
+  <img src="keren.gif mp4" alt="video" width="100%" />
 </p>
 </div>
 
