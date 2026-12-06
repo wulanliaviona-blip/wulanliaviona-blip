@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" width="100%">
+  <defs>
+    <clipPath id="a"><rect x="20" y="57" height="28" width="0"><animate attributeName="width" values="0;0;170;170;0" keyTimes="0;0.03125;0.10625;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="b"><rect x="20" y="85" height="28" width="0"><animate attributeName="width" values="0;0;270;270;0" keyTimes="0;0.125;0.2375;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c"><rect x="20" y="113" height="28" width="0"><animate attributeName="width" values="0;0;340;340;0" keyTimes="0;0.25625;0.39375;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="d"><rect x="20" y="141" height="28" width="0"><animate attributeName="width" values="0;0;270;270;0" keyTimes="0;0.4125;0.525;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="e"><rect x="20" y="169" height="28" width="0"><animate attributeName="width" values="0;0;290;290;0" keyTimes="0;0.54375;0.6625;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="f"><rect x="20" y="197" height="28" width="0"><animate attributeName="width" values="0;0;40;40;0" keyTimes="0;0.68125;0.70625;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="g"><rect x="20" y="225" height="28" width="0"><animate attributeName="width" values="0;0;210;210;0" keyTimes="0;0.725;0.825;0.96875;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="796" height="276" rx="14" fill="#0D1117" stroke="#F5D77A" stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="2" y="2" width="796" height="36" rx="14" fill="#161B22"/>
+  <circle cx="26" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="48" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="70" cy="20" r="6" fill="#27C93F"/>
+  <text x="400" y="25" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="13" fill="#8B949E">tentang-saya.js</text>
+
+  <g font-family="Consolas,Menlo,monospace" font-size="16" fill="#C9D1D9">
+    <text x="30" y="77" clip-path="url(#a)"><tspan fill="#C792EA">const</tspan> <tspan fill="#79C0FF">wulan</tspan> = {</text>
+    <text x="49" y="105" clip-path="url(#b)"><tspan fill="#F5D77A">nama</tspan>: <tspan fill="#00F5A0">"Wulan Liaviona"</tspan>,</text>
+    <text x="49" y="133" clip-path="url(#c)"><tspan fill="#F5D77A">hobi</tspan>: <tspan fill="#00F5A0">"ngoding HTML, CSS, JS"</tspan>,</text>
+    <text x="49" y="161" clip-path="url(#d)"><tspan fill="#F5D77A">hidup</tspan>: <tspan fill="#00F5A0">"sekedar hidup"</tspan>,</text>
+    <text x="49" y="189" clip-path="url(#e)"><tspan fill="#F5D77A">hidupnya</tspan>: <tspan fill="#00F5A0">"hanya sekedar"</tspan></text>
+    <text x="30" y="217" clip-path="url(#f)">};</text>
+    <text x="30" y="245" clip-path="url(#g)"><tspan fill="#79C0FF">wulan</tspan>.<tspan fill="#FFA657">salamKenal</tspan>();</text>
+  </g>
+
+  <g>
+    <rect x="224" y="231" width="9" height="19" fill="#F5D77A">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.825;0.826;0.96875;1" dur="16s" repeatCount="indefinite"/>
+  </g>
+</svg>
