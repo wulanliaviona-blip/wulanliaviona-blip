@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:00D9F5,100:00F5A0&text=Wulan%20Liaviona&fontColor=FFFFFF&fontSize=48&animation=twinkling&fontAlignY=38&desc=%3C%2F%3E%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
-
+<p align="center">
+  <img src="keren.gif" alt="video" width="100%" />
+</p>
 </div>
 
 ---
