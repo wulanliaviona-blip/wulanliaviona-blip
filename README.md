@@ -1,8 +1,7 @@
 <div align="center">
 
-<p align="center">
-  <img src="keren.gif.mp4" alt="video" width="100%" />
-</p>
+https://github.com/user-attachments/assets/8d19c8e1-7c59-4921-9e45-f793f6fabe93
+
 </div>
 
 ---
@@ -30,5 +29,3 @@
 <p align="center">
   <img src="plane.svg" alt="plane" width="100%" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00D9F5,100:00F5A0&section=footer" width="100%" />
