@@ -9,7 +9,7 @@
 ## 📜 Tentang Saya
 
 <p align="center">
-  <i>"Saya hidup sekedar hidup, dan saya hidupnya hanya sekedar."</i>
+  <img src="about-typing.svg" alt="tentang saya" width="100%" />
 </p>
 
 ## 📬 Kontak
@@ -21,16 +21,6 @@
   &nbsp;&nbsp;
   <a href="mailto:wulanliaviona@gmail.com">
     <img src="btn-email.svg" alt="Email" width="240" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://wa.me/628XXXXXXXXXX">
-    <img src="btn-wa.svg" alt="WhatsApp" width="240" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@USERNAMEKAMU">
-    <img src="btn-tiktok.svg" alt="TikTok" width="240" />
   </a>
 </p>
 
